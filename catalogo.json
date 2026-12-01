@@ -1,0 +1,50 @@
+[
+  {
+    "id": "MOD-001",
+    "peca": "Vestido Midi Fluido Floral",
+    "categoria": "Vestido",
+    "cor": "Verde Sálvia",
+    "paleta": ["pastel", "natural", "suave"],
+    "tecido": "Viscose leve",
+    "clima": ["calor", "ameno"],
+    "ocasioes": ["casamento de dia", "campo", "almoço elegante"],
+    "tamanhos_disponiveis": ["P", "M"],
+    "preco": 289.90
+  },
+  {
+    "id": "MOD-002",
+    "peca": "Conjunto Alfaiataria Linho (Colete + Calça Pantalona)",
+    "categoria": "Conjunto",
+    "cor": "Off-White",
+    "paleta": ["neutra", "clara"],
+    "tecido": "Linho misto respirável",
+    "clima": ["calor", "ameno"],
+    "ocasioes": ["casamento de dia", "campo", "evento corporativo"],
+    "tamanhos_disponiveis": ["M", "G"],
+    "preco": 359.00
+  },
+  {
+    "id": "MOD-003",
+    "peca": "Blazer Estruturado Lã Fria",
+    "categoria": "Terceira Peça",
+    "cor": "Preto",
+    "paleta": ["escura", "clássica"],
+    "tecido": "Lã fria pesada",
+    "clima": ["frio"],
+    "ocasioes": ["trabalho", "jantar formal", "inverno"],
+    "tamanhos_disponiveis": ["P", "M", "G"],
+    "preco": 420.00
+  },
+  {
+    "id": "MOD-004",
+    "peca": "Sandália Salto Bloco Médio",
+    "categoria": "Calçado",
+    "cor": "Nude Rosado",
+    "paleta": ["neutra", "suave"],
+    "tecido": "Couro macio",
+    "clima": ["calor", "ameno", "frio"],
+    "ocasioes": ["casamento de dia", "campo", "festa"],
+    "tamanhos_disponiveis": ["36", "37", "38"],
+    "preco": 199.90
+  }
+]
